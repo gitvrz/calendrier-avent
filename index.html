@@ -291,7 +291,7 @@ function r23(){
   let cells='';
   for(let p=0;p<XC*XR;p++)cells+=xof[p]?`<div class="xc" data-p="${p}">${xnum[p]?`<i>${xnum[p]}</i>`:''}<span></span></div>`:'<span></span>';
   const kb=all?'':`<div class="xkb">${['AZERTYUIOP','QSDFGHJKLM','WXCVBN'].map((r,j)=>`<div>${r.split('').map(k=>`<button data-k="${k}">${k}</button>`).join('')}${j===2?'<button class="bs" data-k="BS" aria-label="Effacer">⌫</button>':''}</div>`).join('')}</div>`;
-  $('g').innerHTML=`<h2>23 · Mots croisés</h2><p class="intro">Des mots rien qu'à nous. Touche une case et écris ta réponse : un mot juste passe en vert.</p>
+  $('g').innerHTML=`<h2>23 · Mots croisés</h2><p class="intro"><b>Thème :</b> nourriture (évidemment).</p>
   <div class="xgrid" style="--cols:${XC}">${cells}</div><div class="xcl" id="xcl"></div><div id="xEnd"></div>
   ${all?'':`<div class="xbar"><div class="xq" id="xq"></div>${kb}</div>`}`;
   xPaint();
