@@ -147,6 +147,7 @@ const D={"m22": {"plan": ["KKTTTTXXX", "KKTTTTXXX", "KKTTTTXXX", "SSSSSSCCC", "S
 const KEY='avent-justine-v1';
 let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+if(!S.d22||S.d22.v!==2)S.d22={v:2};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const un=s=>decodeURIComponent(escape(atob(s))).split('').reverse().join('');
